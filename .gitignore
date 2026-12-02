@@ -1,0 +1,17 @@
+# Keep institutional data, generated outputs and local secrets private
+*.xls
+*.xlsx
+*.csv
+*.zip
+*.joblib
+*.pkl
+*.ubj
+*.model
+leakage_safe_outputs_*/
+Results/
+.ipynb_checkpoints/
+.env
+__pycache__/
+
+# Allow only the bundled fictional demonstration CSV
+!/synthetic_anc_data.csv
