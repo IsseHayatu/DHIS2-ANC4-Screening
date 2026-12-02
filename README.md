@@ -16,7 +16,7 @@ The experimental labels represent simulated inflation, not independently verifie
 
 ## Run the notebook
 
-The notebook upload is pending. The instructions below apply once the companion notebook has been added to this repository.
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/IsseHayatu/DHIS2-ANC4-Screening/blob/main/DHIS2_ANC4_Screening.ipynb)
 
 1. Open `DHIS2_ANC4_Screening.ipynb` in Google Colab with a CPU runtime.
 2. Run the environment setup and import cells.
